@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7373F68A-DB73-412A-B0A3-C8E42ABD8819}|Eje6\\Eje6.csproj|c:\\users\\ikerm\\onedrive\\2\u00BAdam\\programacionsp\\treads\u0026tasks\\eje6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7373F68A-DB73-412A-B0A3-C8E42ABD8819}|Eje6\\Eje6.csproj|solutionrelative:eje6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFDE352B-94BC-4985-A535-6D64C43351D1}|Eje5\\Eje5.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFDE352B-94BC-4985-A535-6D64C43351D1}|Eje5\\Eje5.csproj|solutionrelative:eje5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{409B1F87-B113-4CE8-9260-065FD9CA9A6C}|Eje4\\Eje4.csproj|c:\\users\\ikerm\\onedrive\\2\u00BAdam\\programacionsp\\treads\u0026tasks\\eje4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{409B1F87-B113-4CE8-9260-065FD9CA9A6C}|Eje4\\Eje4.csproj|solutionrelative:eje4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE35337E-007A-4964-AA8D-8C2BCDE815DF}|Eje3\\Eje3.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE35337E-007A-4964-AA8D-8C2BCDE815DF}|Eje3\\Eje3.csproj|solutionrelative:eje3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE35337E-007A-4964-AA8D-8C2BCDE815DF}|Eje3\\Eje3.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE35337E-007A-4964-AA8D-8C2BCDE815DF}|Eje3\\Eje3.csproj|solutionrelative:eje3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{409B1F87-B113-4CE8-9260-065FD9CA9A6C}|Eje4\\Eje4.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{409B1F87-B113-4CE8-9260-065FD9CA9A6C}|Eje4\\Eje4.csproj|solutionrelative:eje4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBB890D6-F84A-4F8B-902D-CCA84ED029AA}|Eje2\\Eje2.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBB890D6-F84A-4F8B-902D-CCA84ED029AA}|Eje2\\Eje2.csproj|solutionrelative:eje2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE35337E-007A-4964-AA8D-8C2BCDE815DF}|Eje3\\Eje3.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE35337E-007A-4964-AA8D-8C2BCDE815DF}|Eje3\\Eje3.csproj|solutionrelative:eje3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2987311-C8B6-437E-ACEB-FA82212BFEFB}|Eje1\\Eje1.csproj|C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\eje1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2987311-C8B6-437E-ACEB-FA82212BFEFB}|Eje1\\Eje1.csproj|solutionrelative:eje1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje6\\Program.cs",
+              "RelativeDocumentMoniker": "Eje6\\Program.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje6\\Program.cs*",
+              "RelativeToolTip": "Eje6\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:09:57.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje3\\Program.cs",
+              "RelativeDocumentMoniker": "Eje3\\Program.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje3\\Program.cs",
+              "RelativeToolTip": "Eje3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:11:08.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje2\\Program.cs",
+              "RelativeDocumentMoniker": "Eje2\\Program.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje2\\Program.cs",
+              "RelativeToolTip": "Eje2\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwDYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:06:21.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje1\\Program.cs",
+              "RelativeDocumentMoniker": "Eje1\\Program.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje1\\Program.cs",
+              "RelativeToolTip": "Eje1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:51:57.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje3\\Form1.cs",
+              "RelativeDocumentMoniker": "Eje3\\Form1.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje3\\Form1.cs",
+              "RelativeToolTip": "Eje3\\Form1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:01:04.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje3\\Form1.cs",
+              "RelativeDocumentMoniker": "Eje3\\Form1.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje3\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Eje3\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:00:59.922Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje4\\Form1.cs",
+              "RelativeDocumentMoniker": "Eje4\\Form1.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje4\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Eje4\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:01:40.306Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje4\\Form1.cs",
+              "RelativeDocumentMoniker": "Eje4\\Form1.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje4\\Form1.cs",
+              "RelativeToolTip": "Eje4\\Form1.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAswKIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:01:43.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje5\\Program.cs",
+              "RelativeDocumentMoniker": "Eje5\\Program.cs",
+              "ToolTip": "C:\\Users\\ikerm\\OneDrive\\2\u00BADAM\\ProgramacionSP\\Treads\u0026Tasks\\Eje5\\Program.cs",
+              "RelativeToolTip": "Eje5\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwF8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:23:48.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

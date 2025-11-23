@@ -1,0 +1,8 @@
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\bin\Debug\Eje2.exe.config
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\bin\Debug\Eje2.exe
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\bin\Debug\Eje2.pdb
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\obj\Debug\Eje2.csproj.AssemblyReference.cache
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\obj\Debug\Eje2.csproj.CoreCompileInputs.cache
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\obj\Debug\Eje2.exe
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\obj\Debug\Eje2.pdb
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje2\obj\Debug\Eje2.exe.config

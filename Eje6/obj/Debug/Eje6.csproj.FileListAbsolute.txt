@@ -1,0 +1,16 @@
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\bin\Debug\Eje6.exe.config
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\bin\Debug\Eje6.exe
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\bin\Debug\Eje6.pdb
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\obj\Debug\Eje6.csproj.AssemblyReference.cache
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\obj\Debug\Eje6.csproj.CoreCompileInputs.cache
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\obj\Debug\Eje6.exe
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\obj\Debug\Eje6.pdb
+C:\Users\ikerm\OneDrive\2ºDAM\DInterfaces\Tema5\Treads&Tasks\Eje6\obj\Debug\Eje6.exe.config
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\bin\Debug\Eje6.exe.config
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\bin\Debug\Eje6.exe
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\bin\Debug\Eje6.pdb
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\obj\Debug\Eje6.csproj.AssemblyReference.cache
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\obj\Debug\Eje6.exe.config
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\obj\Debug\Eje6.csproj.CoreCompileInputs.cache
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\obj\Debug\Eje6.exe
+C:\Users\ikerm\OneDrive\2ºDAM\ProgramacionSP\Treads&Tasks\Eje6\obj\Debug\Eje6.pdb
